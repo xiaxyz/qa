@@ -1,0 +1,176 @@
+{
+  "string": [
+    {
+      "name": "tabHome",
+      "value": "主页"
+    },
+    {
+      "name": "tabPersonal",
+      "value": "我的"
+    },
+    {
+      "name": "tabRemind",
+      "value": "消息"
+    },
+    {
+      "name": "tabChat",
+      "value": "直答"
+    },
+    {
+      "name": "search",
+      "value": "搜索"
+    },
+    {
+      "name": "homeSuggested",
+      "value": "推荐"
+    },
+    {
+      "name": "homeFollowing",
+      "value": "关注"
+    },
+    {
+      "name": "edit",
+      "value": "编辑"
+    },
+    {
+      "name": "customizeHome",
+      "value": "定制首页"
+    },
+    {
+      "name": "clickToLogin",
+      "value": "点我登录"
+    },
+    {
+      "name": "help",
+      "value": "帮助"
+    },
+    {
+      "name": "smsLogin",
+      "value": "短信验证码登录"
+    },
+    {
+      "name": "passwordLogin",
+      "value": "密码登录"
+    },
+    {
+      "name": "userAccount",
+      "value": "账号/邮箱/手机号"
+    },
+    {
+      "name": "userPassword",
+      "value": "密码"
+    },
+    {
+      "name": "login",
+      "value": "登录"
+    },
+    {
+      "name": "signup",
+      "value": "注册"
+    },
+    {
+      "name": "clickViewProfile",
+      "value": "点击查看个人主页"
+    },
+    {
+      "name": "logout",
+      "value": "退出登录"
+    },
+    {
+      "name": "creatorCenter",
+      "value": "创作者中心"
+    },
+    {
+      "name": "inputQuestion",
+      "value": "输入问题"
+    },
+    {
+      "name": "askQuestion",
+      "value": "提个问题"
+    },
+    {
+      "name": "inputQuestionDetails",
+      "value": "对问题补充说明（选填）"
+    },
+    {
+      "name": "askQuestionTitle",
+      "value": "提问"
+    },
+    {
+      "name": "publish",
+      "value": "发布"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "知星"
+    },
+    {
+      "name": "writeAnswer",
+      "value": "写回答"
+    },
+    {
+      "name": "inviteAnswer",
+      "value": "邀请回答"
+    },
+    {
+      "name": "goodQuestion",
+      "value": "好问题"
+    },
+    {
+      "name": "inputAnswer",
+      "value": "输入回答"
+    },
+    {
+      "name": "follow",
+      "value": "关注"
+    },
+    {
+      "name": "privateMessage",
+      "value": "私信"
+    },
+    {
+      "name": "addImage",
+      "value": "添加图片"
+    },
+    {
+      "name": "question",
+      "value": "问题"
+    },
+    {
+      "name": "answer",
+      "value": "回答"
+    },
+    {
+      "name": "inputSearch",
+      "value": "搜索内容"
+    },
+    {
+      "name": "pleaseLogin",
+      "value": "请登录"
+    },
+    {
+      "name": "unfollow",
+      "value": "取消关注"
+    },
+    {
+      "name": "userName",
+      "value": "用户名"
+    },
+    {
+      "name": "confirmPassword",
+      "value": "确认密码"
+    },
+    {
+      "name": "passwordInconsistency",
+      "value": "密码不一致"
+    },
+    {
+      "name": "loginFail",
+      "value": "登录失败"
+    },
+    {
+      "name": "confirm",
+      "value": "确定"
+    }
+  ]
+}

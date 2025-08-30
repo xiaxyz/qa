@@ -1,0 +1,184 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "tabHome",
+      "value": "home"
+    },
+    {
+      "name": "tabPersonal",
+      "value": "personal"
+    },
+    {
+      "name": "tabRemind",
+      "value": "remind"
+    },
+    {
+      "name": "tabChat",
+      "value": "chat"
+    },
+    {
+      "name": "search",
+      "value": "search"
+    },
+    {
+      "name": "homeSuggested",
+      "value": "suggested"
+    },
+    {
+      "name": "homeFollowing",
+      "value": "following"
+    },
+    {
+      "name": "edit",
+      "value": "edit"
+    },
+    {
+      "name": "customizeHome",
+      "value": "customizeHome"
+    },
+    {
+      "name": "clickToLogin",
+      "value": "clickToLogin"
+    },
+    {
+      "name": "help",
+      "value": "help"
+    },
+    {
+      "name": "smsLogin",
+      "value": "smsLogin"
+    },
+    {
+      "name": "passwordLogin",
+      "value": "passwordLogin"
+    },
+    {
+      "name": "userAccount",
+      "value": "userAccount"
+    },
+    {
+      "name": "userPassword",
+      "value": "userPassword"
+    },
+    {
+      "name": "login",
+      "value": "login"
+    },
+    {
+      "name": "signup",
+      "value": "signup"
+    },
+    {
+      "name": "clickViewProfile",
+      "value": "clickViewProfile"
+    },
+    {
+      "name": "logout",
+      "value": "logout"
+    },
+    {
+      "name": "creatorCenter",
+      "value": "creatorCenter"
+    },
+    {
+      "name": "inputQuestion",
+      "value": "inputQuestion"
+    },
+    {
+      "name": "askQuestion",
+      "value": "askQuestion"
+    },
+    {
+      "name": "inputQuestionDetails",
+      "value": "inputQuestionDetails"
+    },
+    {
+      "name": "askQuestionTitle",
+      "value": "askQuestionTitle"
+    },
+    {
+      "name": "publish",
+      "value": "publish"
+    },
+    {
+      "name": "writeAnswer",
+      "value": "writeAnswer"
+    },
+    {
+      "name": "inviteAnswer",
+      "value": "inviteAnswer"
+    },
+    {
+      "name": "goodQuestion",
+      "value": "goodQuestion"
+    },
+    {
+      "name": "inputAnswer",
+      "value": "inputAnswer"
+    },
+    {
+      "name": "follow",
+      "value": "follow"
+    },
+    {
+      "name": "privateMessage",
+      "value": "privateMessage"
+    },
+    {
+      "name": "addImage",
+      "value": "addImage"
+    },
+    {
+      "name": "question",
+      "value": "question"
+    },
+    {
+      "name": "answer",
+      "value": "answer"
+    },
+    {
+      "name": "inputSearch",
+      "value": "inputSearch"
+    },
+    {
+      "name": "pleaseLogin",
+      "value": "pleaseLogin"
+    },
+    {
+      "name": "unfollow",
+      "value": "unfollow"
+    },
+    {
+      "name": "userName",
+      "value": "userName"
+    },
+    {
+      "name": "confirmPassword",
+      "value": "confirmPassword"
+    },
+    {
+      "name": "passwordInconsistency",
+      "value": "passwordInconsistency"
+    },
+    {
+      "name": "loginFail",
+      "value": "loginFail"
+    },
+    {
+      "name": "confirm",
+      "value": "confirm"
+    }
+  ]
+}

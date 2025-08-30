@@ -1,0 +1,48 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#ffffff"
+    },
+    {
+      "name": "theme",
+      "value": "#009fff"
+    },
+    {
+      "name": "primary_background",
+      "value": "#ffffff"
+    },
+    {
+      "name": "secondary_background",
+      "value": "#afafaf"
+    },
+    {
+      "name": "primary_font",
+      "value": "#000000"
+    },
+    {
+      "name": "secondary_font",
+      "value": "#5f5f5f"
+    },
+    {
+      "name": "reverse_font",
+      "value": "#ffffff"
+    },
+    {
+      "name": "input_background",
+      "value": "#efefef"
+    },
+    {
+      "name": "svg_fill",
+      "value": "#6f6f6f"
+    },
+    {
+      "name": "border",
+      "value": "#afafaf"
+    },
+    {
+      "name": "user_font",
+      "value": "#0000ff"
+    }
+  ]
+}
